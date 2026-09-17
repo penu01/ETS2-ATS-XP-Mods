@@ -1,1 +1,14 @@
-100X XP BONUS
+Author: penu
+
+- 100x faster XP gain
+- Compatible with ETS2 1.61.1.0s
+- Enable only one XP mod at a time
+
+Other XP mods on Steam:
+- 2X XP: https://steamcommunity.com/sharedfiles/filedetails/?id=2933707467
+- 4X XP: https://steamcommunity.com/sharedfiles/filedetails/?id=2965081731
+- 5X XP: https://steamcommunity.com/sharedfiles/filedetails/?id=2965100835
+- 10X XP: https://steamcommunity.com/sharedfiles/filedetails/?id=2965104012
+- 1000X XP: https://steamcommunity.com/sharedfiles/filedetails/?id=2974901730
+
+GitHub: https://github.com/penu01/ETS2-ATS-XP-Mods/tree/main/ETS2/ETS2-100X-MOD

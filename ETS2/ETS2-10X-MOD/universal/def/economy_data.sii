@@ -93,6 +93,7 @@ economy_data : economy.data.storage
 ##
 ## Skill job filtering
 ##
+
 	fixed_revenue: 600	# in Euro
 	revenue_coef_per_km: 0.9 # Revenue coefficient per km used during freight market jobs.
 	cargo_market_revenue_coef_per_km: 1.0 # Revenue coefficient per km used during cargo market jobs.
@@ -100,24 +101,24 @@ economy_data : economy.data.storage
 	reward_bonus_level: 0.015
 
 #  Experience points
-	free_roam_report_limit: 100
+	free_roam_report_limit: 1000
 
 	exp_cargo_delivery: 	10.0		# 10x of base (1.0)
 	exp_free_roam: 		5.0		# 10x of base (0.5)
 	exp_road_discovery:	8.0		# 10x of base (0.8)
 
-	exp_park_bonus: 15			# bonus for not using the autopark feature on EASY parking spot
-	exp_park_bonus_medium: 40		# bonus for not using the autopark feature on MEDIUM parking spot
-	exp_park_bonus_hard: 90			# bonus for not using the autopark feature on HARD parking spot
+	exp_park_bonus: 150			# 10x of base (15)
+	exp_park_bonus_medium: 400		# 10x of base (40)
+	exp_park_bonus_hard: 900			# 10x of base (90)
 
-	exp_park_double_bonus: 20		# bonus for not using the autopark feature on EASY parking spot with double
-	exp_park_double_bonus_medium: 60	# bonus for not using the autopark feature on MEDIUM parking spot with double
-	exp_park_double_bonus_hard: 170		# bonus for not using the autopark feature on HARD parking spot with double
+	exp_park_double_bonus: 200		# 10x of base (20)
+	exp_park_double_bonus_medium: 600	# 10x of base (60)
+	exp_park_double_bonus_hard: 1700		# 10x of base (170)
 
-	exp_park_load_bonus: 15		# exp bonus for manually parking trailer during loading phase of the job
+	exp_park_load_bonus: 150		# 10x of base (15)
 
-	exp_damaged_cargo:	5		# -5 XP per 1% of cargo damage
-	exp_damaged_cargo_factor: 0.04		# -4% of total XP per 1% of cargo damage
+	exp_damaged_cargo:	0.5		# 10x divided from base (5)
+	exp_damaged_cargo_factor: 0.004		# 10x divided from base (0.04)
 
 
 	adr_info_icon[]:	"1|/material/ui/icon/adr_1.mat"
