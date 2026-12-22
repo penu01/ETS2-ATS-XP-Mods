@@ -1,7 +1,7 @@
 Author: penu
 
 - 2x faster XP gain
-- Compatible with ETS2 1.61.1.0s
+- Compatible with ETS2 1.62.4.2s
 - Enable only one XP mod at a time
 
 Other XP mods on Steam:
