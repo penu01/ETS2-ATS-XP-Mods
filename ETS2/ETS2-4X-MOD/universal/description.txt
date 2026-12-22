@@ -1,6 +1,7 @@
 Author: penu
 
 - 4x faster XP gain
+- Supports both Truck and Bus (Coaches) XP
 - Compatible with ETS2 1.62.4.2s
 - Enable only one XP mod at a time
 
